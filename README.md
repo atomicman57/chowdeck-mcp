@@ -1,6 +1,6 @@
 # Chowdeck MCP
 
-An unofficial, [MIT-licensed](LICENSE) MCP server for discovering food, preparing orders and tracking deliveries on Chowdeck. This fork extends [thathman/chowdeck-mcp](https://github.com/thathman/chowdeck-mcp); original author and copyright notices are preserved. See [NOTICE.md](NOTICE.md) for the unofficial-project notice.
+An unofficial, [MIT-licensed](LICENSE) MCP server for discovering food, preparing orders and tracking deliveries on Chowdeck. This fork extends [thathman/chowdeck-mcp](https://github.com/thathman/chowdeck-mcp); original author and copyright notices are preserved. Not affiliated with Chowdeck or Paystack; see [NOTICE.md](NOTICE.md).
 
 ## Features
 
